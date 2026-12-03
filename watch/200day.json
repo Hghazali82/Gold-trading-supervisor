@@ -1,0 +1,5 @@
+{
+  "note": "Watch for a daily close back above the 200-day average. Added 2026-12-03.",
+  "tickers": ["JPM", "QCOM", "QQQ", "UNH", "MU"],
+  "confirm_days": 2
+}
