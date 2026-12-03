@@ -2,7 +2,7 @@
 """Daily 200-day watch: for each ticker in watch/200day.json, compare the latest
 daily close with that day's 200-day average (recomputed every run, since the
 average moves). Reports CROSSED (first close above), CONFIRMED (confirm_days
-closes in a row above), STILL BELOW (gap in % and ATR) or FELL BACK.
+closes in a row above), HELD 10 (10 closes in a row: the entry the backtest favoured), STILL BELOW (gap in % and ATR) or FELL BACK.
 Exit 0 when anything crossed or confirmed, 1 otherwise.
 
     python3 .claude/skills/leaps-zones/watch200.py [--file watch/200day.json]
@@ -36,10 +36,13 @@ for s in cfg["tickers"]:
     atr = sum(tr) / 14
     gap = (cl[-1] / s200 - 1) * 100
     day = bars[-1][0].isoformat()
-    if run >= need:
+    if run == 10:
+        status, hit = "HELD 10", True
+        msg = "10 closes in a row above: the tested entry point (fewest failed crosses)"
+    elif run >= need:
         status = "CONFIRMED" if run == need else "ABOVE"
         hit = hit or run == need
-        msg = "%d closes in a row above" % run
+        msg = "%d closes in a row above%s" % (run, "" if run > 10 else ", %d more to the 10-day hold" % (10 - run))
     elif run >= 1:
         status, hit = "CROSSED", True
         msg = "first close above, needs %d more to confirm" % (need - run)
