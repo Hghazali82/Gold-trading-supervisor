@@ -1,41 +1,10 @@
 {
-  "note": "Spot XAUUSD (OANDA) alert levels from 2026-12-04. Checked on GC=F futures bars; spot is estimated as futures minus the gap below.",
-  "futures_minus_spot": 26,
+  "note": "Spot XAUUSD levels for Mon 2026-12-07 (set Fri Dec 4 after the jobs-report spike to ~3,770). Checked on GC=F futures bars; spot = futures minus the gap below (about 22-26 on Dec 4).",
+  "futures_minus_spot": 23,
   "alerts": [
-    {
-      "level": 3574.52,
-      "dir": "down",
-      "why": "Dec 1-2 low: the bounce has failed (user's own alert)"
-    },
-    {
-      "level": 3640,
-      "dir": "down",
-      "why": "next support; below it 3,600-3,575 comes into play"
-    },
-    {
-      "level": 3656,
-      "dir": "down",
-      "why": "Dec 2 base breaking: bear scenario under way"
-    },
-    {
-      "level": 3718,
-      "dir": "up",
-      "why": "back above VWAP: the short-term sell-off has paused"
-    },
-    {
-      "level": 3775,
-      "dir": "up",
-      "why": "new bounce high: the short idea is invalid"
-    },
-    {
-      "level": 3700,
-      "dir": "up",
-      "why": "bounce has reached the short zone 3,700-3,718: watch for a 15-min close back below 3,700"
-    },
-    {
-      "level": 3732,
-      "dir": "up",
-      "why": "above the short plan's maximum stop: the bounce plan is off"
-    }
+    {"level": 3775.65, "dir": "up", "why": "above the Dec 3 high: the bounce is extending. Wait for a DAILY close above it before treating it as a breakout"},
+    {"level": 3800, "dir": "up", "why": "into daily resistance 3,800-3,900 (November breakdown area): next stop 3,880-3,900; longs only on pullbacks"},
+    {"level": 3718, "dir": "down", "why": "back below the post-jobs-report breakout: Friday's spike may have been short-covering"},
+    {"level": 3656, "dir": "down", "why": "Friday's spike fully reversed: the daily downtrend is back in charge; look for shorts on bounces"}
   ]
 }
