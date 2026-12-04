@@ -2,7 +2,7 @@
   "trades": [
     {
       "id": 1,
-      "status": "planned",
+      "status": "cancelled",
       "opened": "2026-12-04",
       "symbol": "XAUUSD",
       "kind": "metal",
@@ -23,7 +23,7 @@
       "exit_price": null,
       "pnl": null,
       "r": null,
-      "reason": null
+      "reason": "Cancel rule hit: gold fell through 3,656 (about 05:30 UTC) with no bounce into 3,700-3,718"
     }
   ]
 }
