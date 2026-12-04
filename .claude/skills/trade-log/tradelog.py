@@ -12,7 +12,7 @@ Standard library only. Data lives in journal/trades.json (committed to git).
     python3 tradelog.py stats
 
 Kinds and the multiplier used for dollars:
-  stock 1 (price per share), call / put / spread 100 (price per share of the
+  stock 1 (price per share), metal 1 (qty in ounces: 0.01 lot = 1 oz), call / put / spread 100 (price per share of the
   option, as the broker quotes it). Override with --mult.
 Prices: for a debit trade (stock, bought option, debit spread) --price is what
 was paid per unit; close --price is what it was sold for. Use --side short for
@@ -33,7 +33,7 @@ import sys
 
 PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "journal", "trades.json")
 PATH = os.path.normpath(PATH)
-MULT = {"stock": 1, "call": 100, "put": 100, "spread": 100}
+MULT = {"stock": 1, "metal": 1, "call": 100, "put": 100, "spread": 100}
 
 
 def today():

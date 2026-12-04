@@ -1,3 +1,29 @@
 {
-  "trades": []
+  "trades": [
+    {
+      "id": 1,
+      "status": "planned",
+      "opened": "2026-12-04",
+      "symbol": "XAUUSD",
+      "kind": "metal",
+      "side": "short",
+      "legs": "",
+      "qty": 2.0,
+      "mult": 1,
+      "entry_price": 3702.0,
+      "cost": 7404.0,
+      "fees": 0.0,
+      "max_loss": 50.0,
+      "max_gain": null,
+      "setup": "Upthrust-trend (failed bounce, downtrend)",
+      "exit_plan": "Stop 5 above bounce high (max 3,732); T1 3,680 half, stop to entry; T2 3,656.36; out by 13:15 UTC; plan: plans/gold-2026-12-04-short-bounce-3718.md",
+      "notes": [],
+      "mark": null,
+      "closed": null,
+      "exit_price": null,
+      "pnl": null,
+      "r": null,
+      "reason": null
+    }
+  ]
 }
